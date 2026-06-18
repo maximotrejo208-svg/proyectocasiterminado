@@ -1,0 +1,48 @@
+#titulo{
+ display: flex;
+ color: #81a08196;
+ justify-content: center;
+ font-size: 400%;
+}
+a{
+display: flex;
+color: #2e302e96;
+}
+#frase{
+  display: flex;
+   color: #81a08196;
+   font-size: 150%;
+}
+#productos{
+    width: 500px;
+}
+h3{
+   color: #23e44396; 
+}
+#productos{
+    display: flex;
+    justify-content: space-between;
+    width: 1200px;
+}
+#productos2{
+    display: flex;
+   justify-content: space-between;
+   width: 1200px;
+}
+#h3productos{
+    color: #2e302e96;
+}
+.headerproductos{
+background-color: #81a08196;
+}
+body{
+    background-color: #D3D0CB;
+}
+#tituloproducto{
+   color: #34353496; 
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around
+}
